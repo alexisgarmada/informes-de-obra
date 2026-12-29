@@ -1,0 +1,16 @@
+{
+  "name": "Informes de avance de obra",
+  "short_name": "Informes",
+  "description": "Generador de informes semanales de avance de obra en PDF",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ECEBE7",
+  "theme_color": "#1C1E20",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
